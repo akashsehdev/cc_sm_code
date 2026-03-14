@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784540402732",
+    "project_id": "team-upload-app",
+    "storage_bucket": "team-upload-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784540402732:android:85adde985f22f4e479fd89",
+        "android_client_info": {
+          "package_name": "com.example.cc_sm_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7Oset7ywvduwn4ABw3U6CWNYmczCf7BE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
